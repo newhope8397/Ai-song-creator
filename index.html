@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#EAE7DF">
+<title>AI Devotional Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--page:#EAE7DF;--panel:#F8F5ED;--panel2:#F0EDE4;--sage:#65745B;--sage-dark:#485942;--sage-pale:#E1E6DA;--terracotta:#B97859;--ink:#30352E;--muted:#77786D;--line:#D8D0C2;--white:#FFFEFA}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--page);color:var(--ink);font:14px/1.6 "DM Sans",sans-serif}button,input,textarea,select{font:inherit}.wrap{width:min(1040px,calc(100% - 36px));margin:auto}
+header{background:var(--panel);border-bottom:1px solid var(--line)}.topbar{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink)}.mark{width:38px;height:38px;display:grid;place-items:center;border-radius:9px;background:var(--sage-pale);color:var(--sage-dark);font:20px "Noto Sans Devanagari"}.brand-name{font-weight:700;font-size:15px}.brand-sub{color:var(--muted);font-size:10px;letter-spacing:.08em}nav{display:flex;gap:24px}nav a{color:#5E6157;text-decoration:none;font-size:12px;font-weight:600}
+.intro{padding:52px 0 32px}.eyebrow{color:var(--sage-dark);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}h1{max-width:650px;margin:10px 0;font:500 clamp(34px,5vw,49px)/1.15 "Playfair Display",serif}.intro p{max-width:640px;margin:0;color:var(--muted);line-height:1.8}
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:20px;align-items:start;padding-bottom:58px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:25px}.side{padding:20px}.heading{display:flex;gap:12px;margin-bottom:20px}.number{width:29px;height:29px;flex:0 0 29px;display:grid;place-items:center;border-radius:8px;background:var(--sage-pale);color:var(--sage-dark);font-size:11px;font-weight:700}.heading h2{margin:0 0 3px;font:500 21px "Playfair Display",serif}.heading p{margin:0;color:var(--muted);font-size:12px}
+.field{margin-bottom:18px}.field:last-child{margin-bottom:0}label{display:block;margin-bottom:7px;font-size:12px;font-weight:700}input[type=text],select,textarea{width:100%;border:1px solid var(--line);border-radius:8px;padding:11px 12px;background:var(--white);color:var(--ink);outline:none}input:focus,select:focus,textarea:focus{border-color:var(--sage);box-shadow:0 0 0 3px #65745b18}textarea{min-height:210px;resize:vertical;line-height:1.8}.hint{margin-top:6px;color:var(--muted);font-size:11px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.divider{height:1px;background:var(--line);margin:25px 0}
+.upload{padding:17px;border:1px dashed #B7B9A8;border-radius:9px;background:var(--panel2)}.upload input{width:100%;font-size:12px;color:var(--muted)}audio{display:block;width:100%;margin-top:12px}.filename{margin-top:7px;color:var(--sage-dark);font-size:11px;overflow-wrap:anywhere}
+.primary{width:100%;margin-top:5px;padding:13px 18px;border:0;border-radius:8px;background:var(--sage);color:white;font-weight:700}.primary:hover{background:var(--sage-dark)}.notice{display:none;margin-top:14px;padding:12px 14px;border-radius:8px;background:var(--sage-pale);color:var(--sage-dark);font-size:12px}
+.side h3{margin:0 0 12px;font:500 18px "Playfair Display",serif}.steps{margin:0;padding:0;list-style:none}.steps li{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #E9E4D9;color:#55594F;font-size:12px}.steps li:last-child{border:0}.steps b{color:var(--sage)}.note{margin-top:20px;padding:14px;border-radius:9px;background:var(--sage-pale)}.note strong{display:block;margin-bottom:5px;color:var(--sage-dark);font:600 16px "Noto Sans Devanagari"}.note p{margin:0;color:#596450;font-size:11px}footer{padding:22px 0;border-top:1px solid var(--line);background:#E2DFD6;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.workspace{grid-template-columns:1fr}.side{order:2}}@media(max-width:520px){.wrap{width:calc(100% - 26px)}.topbar{min-height:62px}nav{gap:12px}nav a{font-size:11px}.intro{padding:37px 0 25px}.panel{padding:17px}.grid{grid-template-columns:1fr;gap:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap topbar">
+<a class="brand" href="#"><span class="mark">ॐ</span><span><span class="brand-name">AI Devotional Studio</span><br><span class="brand-sub">DEVOTIONAL MUSIC WORKSPACE</span></span></a>
+<nav><a href="#create">Create</a><a href="#process">How it works</a></nav>
+</div></header>
+<main class="wrap">
+<section class="intro"><div class="eyebrow">A space for devotional creativity</div><h1>Turn devotional words into music.</h1><p>Prepare a bhajan, stotram or prayer for musical composition. Add your lyrics, provide an authorised voice reference if needed, and describe the sound you have in mind.</p></section>
+<section class="workspace" id="create">
+<div class="panel">
+<form id="songForm">
+<section><div class="heading"><span class="number">01</span><div><h2>Song details</h2><p>Give your composition a title and add the complete lyrics.</p></div></div>
+<div class="field"><label for="title">Song title</label><input id="title" type="text" placeholder="e.g. Shiva Tandava Stotram" required></div>
+<div class="grid">
+<div class="field"><label for="language">Language</label><select id="language"><option>Sanskrit</option><option>Hindi</option><option>English</option><option>Marathi</option><option>Other</option></select></div>
+<div class="field"><label for="format">Composition format</label><select id="format"><option>Full composition</option><option>Long-form composition</option><option>Connected sections</option></select></div>
+</div>
+<div class="field"><label for="lyrics">Complete lyrics</label><textarea id="lyrics" placeholder="Paste your complete lyrics here..." required></textarea><div class="hint">Keep verses in the intended order. Add labels such as Intro, Verse or Chorus if useful.</div></div>
+</section>
+<div class="divider"></div>
+<section><div class="heading"><span class="number">02</span><div><h2>Voice reference</h2><p>Optional. Use a recording you own or have permission to use.</p></div></div>
+<div class="field"><label for="sample">Audio sample</label><div class="upload"><input id="sample" type="file" accept="audio/*"><div class="hint">The selected audio is previewed locally in this page.</div><div class="filename" id="filename"></div><audio id="preview" controls hidden></audio></div></div></section>
+<div class="divider"></div>
+<section><div class="heading"><span class="number">03</span><div><h2>Musical direction</h2><p>Describe the arrangement and vocal delivery you prefer.</p></div></div>
+<div class="grid">
+<div class="field"><label for="style">Music style</label><select id="style"><option>Traditional Indian devotional</option><option>Indian classical</option><option>Cinematic devotional</option><option>Orchestral devotional</option><option>Powerful Tandava</option><option>Peaceful meditation</option><option>Indian folk</option></select></div>
+<div class="field"><label for="vocal">Vocal arrangement</label><select id="vocal"><option>Male solo vocal</option><option>Female solo vocal</option><option>Group chanting</option><option>Classical vocal</option><option>Instrumental only</option></select></div>
+<div class="field"><label for="mood">Mood</label><select id="mood"><option>Devotional and majestic</option><option>Peaceful and meditative</option><option>Powerful and energetic</option><option>Emotional and soulful</option><option>Grand and cinematic</option></select></div>
+<div class="field"><label for="tempo">Tempo</label><select id="tempo"><option>Follow the lyrics naturally</option><option>Slow</option><option>Medium</option><option>Fast</option><option>Changing tempo</option></select></div>
+</div>
+<div class="field"><label for="instruments">Preferred instruments</label><input id="instruments" type="text" placeholder="e.g. Damru, tabla, flute, tanpura, strings"></div>
+<div class="field"><label for="pronunciation">Pronunciation guidance</label><input id="pronunciation" type="text" placeholder="e.g. Clear traditional Sanskrit pronunciation"></div>
+<div class="field"><label for="notes">Additional instructions</label><textarea id="notes" style="min-height:105px" placeholder="Describe the melody, pacing, instruments and atmosphere..."></textarea></div>
+</section>
+<button class="primary" type="submit">Prepare composition brief</button><div class="notice" id="result" role="status" aria-live="polite"></div>
+</form>
+</div>
+<aside class="panel side" id="process"><h3>Creation process</h3><ol class="steps"><li><b>01</b><span>Add the title and complete lyrics.</span></li><li><b>02</b><span>Optionally add an authorised voice sample.</span></li><li><b>03</b><span>Choose the musical direction.</span></li><li><b>04</b><span>Prepare the brief for an AI music service.</span></li></ol>
+<div class="note"><strong>ॐ नमः शिवाय</strong><p>A simple workspace for devotional music ideas.</p></div>
+<p class="hint" style="margin-top:18px">Song generation is not connected yet. This page currently collects your settings and previews the selected audio.</p></aside>
+</section>
+</main>
+<footer><div class="wrap foot"><span>AI Devotional Studio</span><span>Experience · Create · Feel Divine</span></div></footer>
+<script>
+const sample=document.getElementById("sample"), preview=document.getElementById("preview"), filename=document.getElementById("filename");
+let audioUrl=null;
+sample.addEventListener("change",()=>{
+  const file=sample.files[0]; if(!file)return;
+  if(audioUrl)URL.revokeObjectURL(audioUrl);
+  audioUrl=URL.createObjectURL(file); preview.src=audioUrl; preview.hidden=false; filename.textContent="Selected: "+file.name;
+});
+document.getElementById("songForm").addEventListener("submit",event=>{
+  event.preventDefault();
+  const brief={
+    title:document.getElementById("title").value.trim(),
+    language:document.getElementById("language").value,
+    format:document.getElementById("format").value,
+    lyrics:document.getElementById("lyrics").value.trim(),
+    voiceSample:sample.files[0]?.name||null,
+    style:document.getElementById("style").value,
+    vocal:document.getElementById("vocal").value,
+    mood:document.getElementById("mood").value,
+    tempo:document.getElementById("tempo").value,
+    instruments:document.getElementById("instruments").value.trim(),
+    pronunciation:document.getElementById("pronunciation").value.trim(),
+    notes:document.getElementById("notes").value.trim()
+  };
+  console.log("Composition brief:",brief);
+  const result=document.getElementById("result");
+  result.style.display="block";
+  result.textContent="Your composition brief is ready. AI song generation still needs to be connected; no audio has been generated or uploaded.";
+});
+</script>
+</body>
+</html>
